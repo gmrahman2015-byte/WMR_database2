@@ -1,0 +1,6 @@
+{
+  "name": "University Matcher",
+  "description": "Find and compare global universities country-wise by level (Bachelor, Masters, PhD, Vocational), tuition fees, IELTS/MOI acceptance, upcoming intake sessions, and direct admission links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
